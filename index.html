@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clipzy - Short-Form Video Editing Agency</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>tailwind.config={theme:{extend:{fontFamily:{sans:['Barlow','sans-serif'],serif:['Instrument Serif','serif'],body:['Inter','sans-serif']},colors:{accent:'#ff4e10',dark:'#222',card:'#3b3b3b',light:'#f5f4f1',green:'#1fbb34'}}}}</script>
+</head>
+<body class="bg-dark text-white font-sans antialiased">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <div class="w-8 h-8 bg-accent rounded-lg flex items-center justify-center">
+          <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <span class="text-xl font-bold">Clipzy</span>
+      </a>
+      <div class="hidden lg:flex items-center gap-8">
+        <a href="#about" class="text-sm text-gray-300 hover:text-white transition font-medium">About</a>
+        <a href="#work" class="text-sm text-gray-300 hover:text-white transition font-medium">Work</a>
+        <a href="#services" class="text-sm text-gray-300 hover:text-white transition font-medium">Service</a>
+        <a href="#pricing" class="text-sm text-gray-300 hover:text-white transition font-medium">Pricing</a>
+      </div>
+      <a href="#contact" class="hidden lg:inline-flex btn-primary px-6 py-2.5 rounded-full text-sm">Book A Free Meeting</a>
+      <button id="mobile-menu-btn" class="lg:hidden"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="mobile-menu fixed inset-0 z-[60] bg-dark flex flex-col p-8">
+    <div class="flex justify-between items-center mb-12"><span class="text-xl font-bold">Clipzy</span><button id="mobile-menu-close"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button></div>
+    <div class="flex flex-col gap-6 text-lg font-semibold"><a href="#about">About</a><a href="#work">Work</a><a href="#services">Service</a><a href="#pricing">Pricing</a><a href="#contact" class="btn-primary text-center px-6 py-3 rounded-full mt-4">Book A Free Meeting</a></div>
+  </div>
+
+  <!-- Hero -->
+  <section class="pt-32 pb-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <!-- Trust badge -->
+      <div class="inline-flex items-center gap-2 bg-card rounded-full px-4 py-2 mb-8 animate-on-scroll">
+        <div class="stars text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <span class="text-xs text-gray-300 font-medium">4.9/5 Reviews on TrustPilot</span>
+      </div>
+      <h1 class="text-5xl md:text-7xl lg:text-[5.5rem] font-extrabold leading-[1.05] mb-6 animate-on-scroll delay-1">
+        Agency that makes your<br>videos & reels <span class="serif-italic text-accent">viral</span>
+      </h1>
+      <p class="text-gray-400 text-base md:text-lg max-w-2xl mx-auto mb-10 font-body animate-on-scroll delay-2">
+        Short-form video editing for influencers, creators, and brands. We transform your raw footage into scroll-stopping Reels, Shorts & TikToks.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-on-scroll delay-3">
+        <a href="#contact" class="btn-primary px-8 py-4 rounded-full text-sm font-bold">
+          Book A Free Meeting
+          <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <a href="#work" class="btn-outline px-8 py-4 rounded-full text-sm">View Our Works</a>
+      </div>
+      <!-- Trusted by -->
+      <p class="text-gray-500 text-xs mt-10 animate-on-scroll delay-4 font-body">Trusted by <span class="text-white font-semibold">10,000+</span> founders & business owners</p>
+    </div>
+  </section>
+
+  <!-- Showreel -->
+  <section id="work" class="pb-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="showreel-frame rounded-3xl overflow-hidden aspect-video flex items-center justify-center animate-on-scroll">
+        <img src="https://framerusercontent.com/images/hAG37Zx8J7xxhrOEWCSfMuJUW8.png?scale-down-to=1024" alt="Showreel" class="w-full h-full object-cover" onerror="this.style.display='none'">
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="w-20 h-20 rounded-full bg-accent/90 flex items-center justify-center cursor-pointer hover:scale-110 transition-transform">
+            <svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Step Process -->
+  <section id="about" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="tag text-xs font-bold px-3 py-1 rounded-full inline-block uppercase tracking-wider">How It Works</span>
+        <h2 class="text-4xl md:text-5xl font-extrabold mt-5 animate-on-scroll">Simple <span class="serif-italic text-accent">3-Step</span> Process</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card rounded-3xl p-8 animate-on-scroll">
+          <span class="step-num text-5xl font-bold">01</span>
+          <h3 class="text-xl font-bold mt-4 mb-3">Submit Your Footage</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Upload your raw footage from DSLR or iPhone. We accept all formats and make it easy to share files.</p>
+        </div>
+        <div class="card rounded-3xl p-8 animate-on-scroll delay-1">
+          <span class="step-num text-5xl font-bold">02</span>
+          <h3 class="text-xl font-bold mt-4 mb-3">We Edit Instantly</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Our team edits your videos with trending hooks, clean transitions, captions, and brand-matched styling.</p>
+        </div>
+        <div class="card rounded-3xl p-8 animate-on-scroll delay-2">
+          <span class="step-num text-5xl font-bold">03</span>
+          <h3 class="text-xl font-bold mt-4 mb-3">Upload & Go Viral</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Upload the finished video and watch the results. More views, more followers, more engagement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="py-20 px-6 section-dark">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <div class="animate-on-scroll">
+          <div class="text-4xl md:text-5xl font-extrabold text-accent"><span class="counter" data-target="50" data-suffix="M+">0</span></div>
+          <p class="text-gray-400 text-sm font-body mt-2">Total Views for Clients</p>
+        </div>
+        <div class="animate-on-scroll delay-1">
+          <div class="text-4xl md:text-5xl font-extrabold text-accent"><span class="counter" data-target="10" data-suffix="K+">0</span></div>
+          <p class="text-gray-400 text-sm font-body mt-2">Videos Edited</p>
+        </div>
+        <div class="animate-on-scroll delay-2">
+          <div class="text-4xl md:text-5xl font-extrabold text-accent"><span class="counter" data-target="5" data-suffix="M+">0</span></div>
+          <p class="text-gray-400 text-sm font-body mt-2">Revenue Generated</p>
+        </div>
+        <div class="animate-on-scroll delay-3">
+          <div class="text-4xl md:text-5xl font-extrabold text-accent"><span class="counter" data-target="30" data-suffix="+">0</span></div>
+          <p class="text-gray-400 text-sm font-body mt-2">Countries Served</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="tag text-xs font-bold px-3 py-1 rounded-full inline-block uppercase tracking-wider">What We Do</span>
+        <h2 class="text-4xl md:text-5xl font-extrabold mt-5 animate-on-scroll">Our <span class="serif-italic text-accent">Services</span></h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card rounded-3xl p-8 animate-on-scroll">
+          <div class="w-12 h-12 rounded-2xl bg-accent/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold mb-2">YouTube Shorts</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Vertical short-form content optimized for the YouTube Shorts algorithm with hooks that grab attention.</p>
+        </div>
+        <div class="card rounded-3xl p-8 animate-on-scroll delay-1">
+          <div class="w-12 h-12 rounded-2xl bg-pink-500/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Instagram Reels</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Scroll-stopping Reels with trending audio, smooth transitions, and captions that boost engagement.</p>
+        </div>
+        <div class="card rounded-3xl p-8 animate-on-scroll delay-2">
+          <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold mb-2">TikTok Videos</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Trend-aware TikTok edits with the perfect pacing, effects, and sound design to go viral.</p>
+        </div>
+        <div class="card rounded-3xl p-8 animate-on-scroll delay-3">
+          <div class="w-12 h-12 rounded-2xl bg-purple-500/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 4V2m0 2a2 2 0 100 4m0-4a2 2 0 110 4m10-4a2 2 0 100 4m0-4a2 2 0 110 4m-6 8v2m0-2a2 2 0 100-4m0 4a2 2 0 110-4"/></svg>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Video Editing</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Professional video edits and content creation tailored to your brand's unique style and voice.</p>
+        </div>
+        <div class="card rounded-3xl p-8 animate-on-scroll delay-4">
+          <div class="w-12 h-12 rounded-2xl bg-yellow-500/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Motion Graphics</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Eye-catching motion graphics and animation design that elevate your content to the next level.</p>
+        </div>
+        <div class="card rounded-3xl p-8 animate-on-scroll delay-4">
+          <div class="w-12 h-12 rounded-2xl bg-green-500/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Brand Strategy</h3>
+          <p class="text-gray-400 text-sm font-body leading-relaxed">Content strategy and creative direction to build a consistent, growth-focused brand presence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="py-24 px-6 section-dark">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div class="animate-on-scroll">
+          <span class="tag text-xs font-bold px-3 py-1 rounded-full inline-block uppercase tracking-wider mb-4">Why Clipzy</span>
+          <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Save <span class="text-accent">70-80%</span> on video editing costs</h2>
+          <p class="text-gray-400 font-body mt-6 leading-relaxed">Hire our expert editors within days. No lengthy recruitment, no overhead. Get professionally trained editors who understand short-form content and know what makes videos go viral.</p>
+          <div class="mt-8 space-y-4">
+            <div class="flex items-center gap-3"><svg class="w-5 h-5 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span class="text-sm font-body">Save 70-80% on salaries vs in-house editors</span></div>
+            <div class="flex items-center gap-3"><svg class="w-5 h-5 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span class="text-sm font-body">Hire within days, not weeks</span></div>
+            <div class="flex items-center gap-3"><svg class="w-5 h-5 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span class="text-sm font-body">Expertly trained on trending formats</span></div>
+            <div class="flex items-center gap-3"><svg class="w-5 h-5 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span class="text-sm font-body">2-week average placement timeline</span></div>
+          </div>
+          <a href="#contact" class="btn-primary inline-flex px-8 py-4 rounded-full text-sm font-bold mt-8">Get Started</a>
+        </div>
+        <div class="animate-on-scroll delay-1">
+          <div class="rounded-3xl overflow-hidden bg-card aspect-square flex items-center justify-center">
+            <img src="https://framerusercontent.com/images/X9eDniLr9j22svkV1KsfOkt16Y.png?scale-down-to=512" alt="Editing preview" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML='<div class=\'text-6xl\'>🎬</div>'">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="tag text-xs font-bold px-3 py-1 rounded-full inline-block uppercase tracking-wider">Testimonials</span>
+        <h2 class="text-4xl md:text-5xl font-extrabold mt-5 animate-on-scroll">Creators <span class="serif-italic text-accent">love</span> us</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="testimonial-card rounded-3xl p-8 animate-on-scroll">
+          <div class="stars text-lg mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="text-gray-300 text-sm font-body leading-relaxed mb-6">"They don't just edit — they understand what works. Every Reel had a strong hook, clean transitions, and it performed."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center text-accent font-bold text-sm">CM</div>
+            <div><p class="font-bold text-sm">@coachmatt_fit</p><p class="text-gray-500 text-xs font-body">112k followers</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card rounded-3xl p-8 animate-on-scroll delay-1">
+          <div class="stars text-lg mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="text-gray-300 text-sm font-body leading-relaxed mb-6">"Their editing completely changed my content game. The Reels were snappy, on-trend, and exactly what my audience loves."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-sm">AA</div>
+            <div><p class="font-bold text-sm">@adam_alvi</p><p class="text-gray-500 text-xs font-body">34k followers</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card rounded-3xl p-8 animate-on-scroll delay-2">
+          <div class="stars text-lg mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="text-gray-300 text-sm font-body leading-relaxed mb-6">"I never thought my Reels could look this professional. Their edits made my brand feel premium — and the growth? Unreal."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-pink-500/20 flex items-center justify-center text-pink-400 font-bold text-sm">RQ</div>
+            <div><p class="font-bold text-sm">@reelqueen_</p><p class="text-gray-500 text-xs font-body">78k followers</p></div>
+          </div>
+        </div>
+      </div>
+      <!-- Result cards -->
+      <div class="grid md:grid-cols-3 gap-6 mt-6">
+        <div class="card rounded-3xl p-6 text-center animate-on-scroll delay-3"><p class="text-accent font-extrabold text-3xl mb-1">+10K</p><p class="text-gray-400 text-sm font-body">Gained 10k followers from this reel</p></div>
+        <div class="card rounded-3xl p-6 text-center animate-on-scroll delay-4"><p class="text-accent font-extrabold text-3xl mb-1">+5K</p><p class="text-gray-400 text-sm font-body">Gained 5k followers in the last month</p></div>
+        <div class="card rounded-3xl p-6 text-center animate-on-scroll delay-4"><p class="text-accent font-extrabold text-3xl mb-1">+10K</p><p class="text-gray-400 text-sm font-body">Gained 10k followers in the last month</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-24 px-6 section-dark">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="tag text-xs font-bold px-3 py-1 rounded-full inline-block uppercase tracking-wider">Pricing</span>
+        <h2 class="text-4xl md:text-5xl font-extrabold mt-5 animate-on-scroll">Simple <span class="serif-italic text-accent">pricing</span></h2>
+        <div class="flex items-center justify-center gap-4 mt-8 animate-on-scroll delay-1">
+          <span id="ml" class="text-sm font-semibold text-white">Monthly</span>
+          <div id="pricing-toggle" class="toggle-switch"></div>
+          <span id="yl" class="text-sm font-semibold text-gray-500">Yearly</span>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <!-- Clipstart -->
+        <div class="pricing-card rounded-3xl p-8 animate-on-scroll">
+          <h3 class="font-bold text-lg mb-1">Clipstart</h3>
+          <p class="text-gray-400 text-sm font-body mb-6">For creators getting started</p>
+          <div class="mb-6"><span class="text-4xl font-extrabold">$<span class="price-val" style="transition:all .3s">299</span></span><span class="text-gray-400 price-period font-body">/mo</span></div>
+          <a href="#contact" class="block text-center btn-outline px-6 py-3 rounded-full text-sm">Get Started</a>
+          <ul class="mt-8 space-y-3 font-body">
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>1 short video/week (4/month)</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>48-72 hour turnaround</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Captions + basic hook optimization</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Email support</li>
+          </ul>
+        </div>
+        <!-- ReelFlow -->
+        <div class="pricing-card featured rounded-3xl p-8 animate-on-scroll delay-1">
+          <div class="flex items-center justify-between mb-1"><h3 class="font-bold text-lg">ReelFlow</h3><span class="badge text-[10px] font-bold px-2.5 py-0.5 rounded-full">Popular</span></div>
+          <p class="text-gray-400 text-sm font-body mb-6">For serious creators</p>
+          <div class="mb-6"><span class="text-4xl font-extrabold">$<span class="price-val" style="transition:all .3s">599</span></span><span class="text-gray-400 price-period font-body">/mo</span></div>
+          <a href="#contact" class="block text-center btn-primary px-6 py-3 rounded-full text-sm font-bold">Get Started</a>
+          <ul class="mt-8 space-y-3 font-body">
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>2-3 videos/week (10-12/month)</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Trending hooks + sound</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Advanced motion/text animations</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Custom brand styling</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Priority delivery + 2 revisions</li>
+          </ul>
+        </div>
+        <!-- ViralBoost -->
+        <div class="pricing-card rounded-3xl p-8 animate-on-scroll delay-2">
+          <h3 class="font-bold text-lg mb-1">ViralBoost</h3>
+          <p class="text-gray-400 text-sm font-body mb-6">For brands & agencies</p>
+          <div class="mb-6"><span class="text-4xl font-extrabold">Custom</span></div>
+          <a href="#contact" class="block text-center btn-outline px-6 py-3 rounded-full text-sm">Contact Us</a>
+          <ul class="mt-8 space-y-3 font-body">
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Unlimited short video edits</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Strategy calls + creative direction</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Thumbnail design for Shorts</li>
+            <li class="flex items-center gap-3 text-sm text-gray-300"><svg class="w-4 h-4 check-green flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Priority Slack/Notion comms</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-24 px-6">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-extrabold animate-on-scroll">Frequently Asked <span class="serif-italic text-accent">Questions</span></h2>
+      </div>
+      <div class="space-y-4">
+        <div class="faq-item rounded-2xl animate-on-scroll"><button class="faq-question w-full flex items-center justify-between p-6 text-left"><span class="font-bold pr-4">What kind of footage do you need?</span><span class="faq-icon text-xl text-accent">+</span></button><div class="faq-answer px-6"><p class="text-gray-400 text-sm font-body pb-6">We accept raw footage from any device — DSLR, iPhone, or screen recordings. Just share your files via Google Drive, Dropbox, or any cloud storage.</p></div></div>
+        <div class="faq-item rounded-2xl animate-on-scroll delay-1"><button class="faq-question w-full flex items-center justify-between p-6 text-left"><span class="font-bold pr-4">How fast is the turnaround?</span><span class="faq-icon text-xl text-accent">+</span></button><div class="faq-answer px-6"><p class="text-gray-400 text-sm font-body pb-6">Our standard turnaround is 48-72 hours for Clipstart. ReelFlow and ViralBoost plans get priority delivery with faster timelines.</p></div></div>
+        <div class="faq-item rounded-2xl animate-on-scroll delay-2"><button class="faq-question w-full flex items-center justify-between p-6 text-left"><span class="font-bold pr-4">Can I get revisions?</span><span class="faq-icon text-xl text-accent">+</span></button><div class="faq-answer px-6"><p class="text-gray-400 text-sm font-body pb-6">Yes! ReelFlow includes 2 revisions per video. ViralBoost includes unlimited revisions. Clipstart includes 1 revision per video.</p></div></div>
+        <div class="faq-item rounded-2xl animate-on-scroll delay-3"><button class="faq-question w-full flex items-center justify-between p-6 text-left"><span class="font-bold pr-4">Do you handle posting too?</span><span class="faq-icon text-xl text-accent">+</span></button><div class="faq-answer px-6"><p class="text-gray-400 text-sm font-body pb-6">We focus on editing and creative direction. You retain full control of your accounts and posting schedule. We deliver ready-to-upload files.</p></div></div>
+        <div class="faq-item rounded-2xl animate-on-scroll"><button class="faq-question w-full flex items-center justify-between p-6 text-left"><span class="font-bold pr-4">Can I cancel anytime?</span><span class="faq-icon text-xl text-accent">+</span></button><div class="faq-answer px-6"><p class="text-gray-400 text-sm font-body pb-6">Absolutely. All plans are month-to-month with no long-term commitments. Cancel anytime with no questions asked.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="py-24 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="cta-gradient rounded-3xl p-12 md:p-16 text-center animate-on-scroll">
+        <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Ready to go <span class="serif-italic text-accent">viral</span>?</h2>
+        <p class="text-gray-300 mb-8 max-w-lg mx-auto font-body">Book a free meeting and let's talk about how we can transform your content.</p>
+        <a href="#" class="btn-primary inline-flex items-center gap-2 px-8 py-4 rounded-full text-sm font-bold">
+          Book A Free Meeting <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-bg pt-20 pb-8 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-8 h-8 bg-accent rounded-lg flex items-center justify-center"><svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            <span class="text-xl font-bold">Clipzy</span>
+          </div>
+          <p class="text-gray-500 text-sm font-body leading-relaxed">Short-form video editing agency for creators and brands who want to go viral.</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-sm mb-4">Pages</h4>
+          <ul class="space-y-3 text-sm text-gray-400 font-body">
+            <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+            <li><a href="#pricing" class="hover:text-white transition">Pricing</a></li>
+            <li><a href="#work" class="hover:text-white transition">Works</a></li>
+            <li><a href="#services" class="hover:text-white transition">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-sm mb-4">Legal</h4>
+          <ul class="space-y-3 text-sm text-gray-400 font-body">
+            <li><a href="#" class="hover:text-white transition">Terms & Conditions</a></li>
+            <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-sm mb-4">Contact</h4>
+          <ul class="space-y-3 text-sm text-gray-400 font-body">
+            <li><a href="#" class="hover:text-white transition">Book A Meeting</a></li>
+            <li><a href="#" class="hover:text-white transition">Blogs</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/5 pt-8 text-center">
+        <p class="text-gray-600 text-xs font-body">Built with Framer</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
